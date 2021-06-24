@@ -14,11 +14,19 @@ The imaging tool allows the user to select their operating system (there are mul
 
 We have set this repository up as a Debian PPA (Personal Package Archive). A PPA allows developers to distribute newer or custom software to users via the same delivery mechanism that the Debian or Raspberry OS uses to update and upgrade its own packages. 
 
-To add the IMLS PPA as a repository, you will need to add GPG keys used to sign (verify the authenticity) of the package. 
+To add the IMLS PPA as a repository, you will need to add GPG keys used to sign (verify the authenticity) of the package:
 
-You may then update the PPA list on your system:
+    curl -s --compressed https://github.com/cantsin/imls-pi-stack/imls-ppa/KEY.gpg | sudo apt-key add -
+    curl -s --compressed https://github.com/cantsin/imls-pi-stack/imls-ppa/KEY_ALT.gpg | sudo apt-key add -
 
-TODO
+You may then add the PPA and update its package list on your system:
+
+    sudo curl -s --compressed -o /etc/apt/sources.list.d/imls-ppa.list https://github.com/cantsin/imls-pi-stack/imls-ppa/contents.list
+    sudo apt update -y
+
+And finally install the relevant package from this PPA:
+
+    sudo apt install -y session-counter-csv
 
 ### Bootstrapping
 
@@ -28,19 +36,20 @@ We have also provided a bootstrap script that does all of the above steps for yo
 
 ## What this repository provides
 
-The bootstrap is a `bash` script that does three things:
+We provide three packages:
 
-1. The bootstrap runs `input-initial-configuration`. This is a `go` program 18F developed to:
-    * Read in the api.data.gov access token.
-    *  Read in the FCFS Seq Id for the library where the Pi is deployed.
-    * Read in a hardware identification tag that helps the librarian know where the device is installed (eg. "reference desk").
-2. The bootstrap makes sure `git` is installed.
-3. It installs the most recent version of `ansible` from the official Ansible PPA.
-4. It pulls the `imls-client-pi-playbook` repository and runs the ansible playbook contained therein.
+- `input-initial-configuration`
+  * Reads in the FCFS Seq Id for the library where the Pi is deployed.
+  * Reads in a hardware identification tag that helps the librarian know where the device is installed (eg. "reference desk").
 
-The librarian runs the bootstrap by opening a terminal and pasting in a command that looks like `bash <(curl -s ...)`, where the URL is to a file in a Github repository. This downloads the script and executes it. 
+- `session-counter`
+  * The actual wifi tracking mechanism, written in `go`. 
+  * Listens passively to wifi chatter and records anonymously which device was seen and for how long
+  * "Forgets" about absent devices if they are gone for more than 2 hours
 
-Not only is the bootstrap never used again, it is not *possible* to use the bootstrap a second time, as we will explain while discussing the [playbook](playbook.md).
+- `session-counter-csv`
+  * Lists the above two as dependencies (thus, installing this package also installs the other two)
+  * Sets up the Pi as a standalone server
 
 ### About the bootstrap
 
@@ -48,7 +57,7 @@ We considered multiple paths to bootstrapping a Raspberry Pi.
 
 1. There are custom IoT operating systems that can be used or licensed. For a pilot, this was not a path we wanted to explore. These often have specific packaging and signing requirements, and further, we were not confident that a librarian (working unsupported) could actually configure a device running one of these operating systems.
 
-2. We considered building a custom Raspbian image that "baked in" the setup scripts. However, there was always the problem of getting an api.data.gov key onto the device. Either a librarian had to boot the Pi and enter the key, or some kind of tricky "name your keyfile *this* and save it on a USB stick called *this*" would have been necessary. This is what led us to our final approach, which was...
+2. We considered building a custom Raspbian image that "baked in" the setup scripts. However, there was always the problem of getting user-specific data onto the device. Either a librarian had to boot the Pi and enter the requisite information, or some kind of tricky "name your parameters *this* and save it on a USB stick called *this*" would have been necessary. This is what led us to our final approach, which was...
 
 3. Use the stock operating system image. This is the image that has the highest probability of being up-to-date, most secure, and most easily used as a "fixed point" in our configuration. It has the best support for installation (the imager "just works"), and the bootstrap script becomes a single-line copy-paste instruction to the librarian. 
 
