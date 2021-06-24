@@ -14,7 +14,7 @@ The imaging tool allows the user to select their operating system (there are mul
 
 We have set this repository up as a Debian PPA (Personal Package Archive). A PPA allows developers to distribute newer or custom software to users via the same delivery mechanism that the Debian or Raspberry OS uses to update and upgrade its own packages. 
 
-To add the IMLS PPA as a repository, you will need to add GPG keys used to sign (verify the authenticity) of the package:
+To add the IMLS PPA as a repository, you will need to add two GPG keys used to sign (verify the authenticity) of the packages in this repository:
 
     curl -s --compressed https://github.com/cantsin/imls-pi-stack/imls-ppa/KEY.gpg | sudo apt-key add -
     curl -s --compressed https://github.com/cantsin/imls-pi-stack/imls-ppa/KEY_ALT.gpg | sudo apt-key add -
