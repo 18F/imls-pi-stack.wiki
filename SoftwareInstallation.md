@@ -43,14 +43,14 @@ We provide three packages:
   * Reads in a hardware identification tag that helps the librarian know where the device is installed (eg. "reference desk").
 
 - `session-counter`
-  * The actual wifi tracking mechanism, written in `go`. 
-  * Listens passively to wifi chatter and records anonymously which device was seen and for how long
-  * "Forgets" about absent devices if they are gone for more than 2 hours
+  * The actual wifi tracking mechanism, written in `go`:
+    * Listens passively to wifi chatter and records anonymously which device was seen and for how long
+    * "Forgets" about absent devices if they are gone for more than 2 hours
 
 - `session-counter-csv`
   * Lists the above two as dependencies (thus, installing this package also installs the other two packages)
-  * Sets up a server on the Pi
-  * Allows the user to download CSVs and images (which are generated at the end of each day)
+  * Sets up a standalone server on the Pi
+    * Allows the user to download CSVs and images (which are generated at the end of each day)
 
 ### About the bootstrap
 
