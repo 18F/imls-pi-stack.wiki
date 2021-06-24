@@ -12,19 +12,16 @@ If you are a library who would like to build and deploy a wifi estimation sensor
 
 ## Purchasing
 
-We have specific [recommendations](./RaspberryHardware) regarding the hardware you can buy to build a wifi sensor.
+We have some [recommendations](./RaspberryHardware) regarding the hardware you can buy to build a wifi sensor.
 
 ## Assembly
 
-Once you have a Raspberry Pi in your possession, you will probably need to assemble it before using it.
+Once you have a Raspberry Pi in your possession, you will probably need to assemble it before using it. The specifics depend on the kit, so we will not cover that here. Most likely, you will also need to purchase a separate WiFi antenna.
 
-## Imaging
+## Software installation
 
-Once you built the Pi, you'll need to image a microSD card with the Raspberry Pi OS. 
+Once you have built the Pi, you'll need to [image a microSD card](./SoftwareInstallation) with the Raspberry Pi OS.
 
 At this point, you should be able to plug your Pi into a monitor, keyboard, and mouse, and actually turn it on!
 
-## Software Installation
-
 After you get your Pi turned on, you can install the [software](./SoftwareInstallation) that runs the sensor.
-
