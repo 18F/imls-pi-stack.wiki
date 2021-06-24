@@ -26,5 +26,5 @@ At this point, you should be able to plug your Pi into a monitor, keyboard, and 
 
 ## Software Installation
 
-After you get your Pi turned on, you can install the software that runs the sensor.
+After you get your Pi turned on, you can install the [software](./SoftwareInstallation) that runs the sensor.
 
