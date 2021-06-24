@@ -16,7 +16,7 @@ We have some [recommendations](./RaspberryHardware) regarding the hardware you c
 
 ## Assembly
 
-Once you have a Raspberry Pi in your possession, you will probably need to assemble it before using it. The specifics depend on the kit, so we will not cover that here. Most likely, you will also need to purchase a separate WiFi antenna.
+Once you have a Raspberry Pi in your possession, you will probably need to assemble it before using it. The specifics depend on the kit, so we will not cover that here. Most likely, you will also need to purchase a separate wifi antenna.
 
 ## Software installation
 
