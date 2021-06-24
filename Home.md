@@ -8,7 +8,7 @@ This software is in the **public domain**. No promises are made regarding its fu
 
 ## Overview
 
-If you are a library who would like to build and deploy a wifi estimation sensor, we recommend you work your way through the docs. We'll help you buy a sensor, set it up, install the code that does the monitoring, and extract your data for your own reporting as well as state/federal WIFISESS PLS reporting.
+If you are a library who would like to build and deploy a wifi estimation sensor, we recommend you work your way through the docs. We'll help you buy a sensor, set it up, install the code that does the monitoring, and extract your data for your own reporting as well as state/federal `WIFISESS` PLS reporting.
 
 ## Purchasing
 
