@@ -20,7 +20,7 @@ Once you have a Raspberry Pi in your possession, you will probably need to assem
 
 ## Software installation
 
-Once you have built the Pi, you'll need to [image a microSD card](./SoftwareInstallation) with the Raspberry Pi OS.
+Once you have built the Pi, you'll need to [image a microSD card](./SoftwareInstallation#installing-the-os) with the Raspberry Pi OS.
 
 At this point, you should be able to plug your Pi into a monitor, keyboard, and mouse, and actually turn it on!
 
