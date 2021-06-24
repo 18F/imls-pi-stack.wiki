@@ -12,7 +12,7 @@ If you are a library who would like to build and deploy a wifi estimation sensor
 
 ## Purchasing
 
-We have specific recommendations regarding the hardware you can buy to build a wifi sensor.
+We have specific [recommendations](./RaspberryHardware) regarding the hardware you can buy to build a wifi sensor.
 
 ## Assembly
 
