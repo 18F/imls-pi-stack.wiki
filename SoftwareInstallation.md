@@ -48,8 +48,9 @@ We provide three packages:
   * "Forgets" about absent devices if they are gone for more than 2 hours
 
 - `session-counter-csv`
-  * Lists the above two as dependencies (thus, installing this package also installs the other two)
-  * Sets up the Pi as a standalone server
+  * Lists the above two as dependencies (thus, installing this package also installs the other two packages)
+  * Sets up a server on the Pi
+  * Allows the user to download CSVs and images (which are generated at the end of each day)
 
 ### About the bootstrap
 
