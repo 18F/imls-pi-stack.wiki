@@ -4,7 +4,7 @@ To set up a Raspberry Pi, a librarian first needs to install the [Raspberry OS](
 
 ## Installing the OS
 
-<img src="/img/imager.png" align="right" width="300px" style="padding: 1em;" alt="the raspberry pi imager; CC0"/>
+<img src="https://www.raspberrypi.org/homepage-9df4b/static/md-82e922d180736055661b2b9df176700c.png" align="right" width="300px" style="padding: 1em;" alt="the raspberry pi imager; CC0"/>
 
 To setup the Raspberry Pi, we first ask the user to download the [Raspberry Pi Imager](https://www.raspberrypi.org/software/). This is a free and open tool for Mac, Windows, and Linux that aids in the creation of microSD cards for the Pi. 
 
