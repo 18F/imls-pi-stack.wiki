@@ -23,7 +23,9 @@ You imaged the card. Now, remove it from the adapter, and plug it into the botto
 
 At about 10m into this video, you'll find a depiction of how to plug things in. We've linked you straight to that spot.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/TEuVU6id_mI?start=606" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+[![how to assemble and connect a RPI 4](http://img.youtube.com/vi/TEuVU6id_mI/0.jpg)](http://www.youtube.com/watch?v=TEuVU6id_mI?start=606 "how to assemble and connect a RPI 4")
 
 (Yes, this gentleman was featured earlier in this setup guide.)
 
