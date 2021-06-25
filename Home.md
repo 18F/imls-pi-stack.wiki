@@ -22,6 +22,6 @@ Once you have a Raspberry Pi in your possession, you will probably need to [asse
 
 Once you have built the Pi, you'll need to [image a microSD card](./InstallingTheOs) with the Raspberry Pi OS.
 
-At this point, you should be able to plug your Pi into a monitor, keyboard, and mouse, and actually turn it on!
+At this point, you should be able to plug your Pi into a monitor, keyboard, and mouse, and actually [turn it on](./TurnOnYourPi)!
 
 After you get your Pi turned on, you can install the [software](./SoftwareInstallation) that runs the sensor.
