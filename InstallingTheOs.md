@@ -38,7 +38,7 @@ This will take a few minutes. It will install the Raspberry Pi OS to the card, a
 
 If the concept of an "operating system" is relatively new to you (or you just never really thought about it before), you can watch this 3m video while you're waiting for the install to finish. Or, you could sip coffee and stare into space. Both are just fine.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/fkGCLIQx1MI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![computer basics: understanding operating systems](http://img.youtube.com/vi/fkGCLIQx1MI/0.jpg)](http://www.youtube.com/watch?v=fkGCLIQx1MI "computer basics: understanding operating systems")
 
 ## Step 4: Exit the imager, turn it on
 
