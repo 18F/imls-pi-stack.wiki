@@ -22,7 +22,7 @@ You may use your own adapter if you have one you are particularly fond of. The o
 
 If you have never used one of these tiny adapters, this video shows you how to insert the microSD card. When working with these, always be gentle; don't force anything. The cards are directional -- they will only go into the adapter or Raspberry Pi *one way*. Therefore, if you can't get the card in, and it goes [kattywumpus](http://www.todayifoundout.com/index.php/2014/04/origins-kitty-corner-catawampus-cat-words/), then stop, back it out, and try it another way.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/YDIWEOL2GYU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![usb card reader](http://img.youtube.com/vi/YDIWEOL2GYU/0.jpg)](http://www.youtube.com/watch?v=YDIWEOL2GYU "usb card reader")
 
 ## Step 3: Install the operating system
 
