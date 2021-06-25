@@ -16,11 +16,11 @@ We have some [requirements](./RaspberryHardware) regarding the hardware for the 
 
 ## Assembly
 
-Once you have a Raspberry Pi in your possession, you will probably need to [assemble it before using it](./Assembly.md). The specifics depend on the kit, so we will not cover that here. 
+Once you have a Raspberry Pi in your possession, you will probably need to [assemble it before using it](./Assembly). The specifics depend on the kit, so we will not cover that here. 
 
 ## Software installation
 
-Once you have built the Pi, you'll need to [image a microSD card](./InstallingTheOs.md) with the Raspberry Pi OS.
+Once you have built the Pi, you'll need to [image a microSD card](./InstallingTheOs) with the Raspberry Pi OS.
 
 At this point, you should be able to plug your Pi into a monitor, keyboard, and mouse, and actually turn it on!
 

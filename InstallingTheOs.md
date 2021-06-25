@@ -42,4 +42,4 @@ If the concept of an "operating system" is relatively new to you (or you just ne
 
 ## Step 4: Exit the imager
 
-Now, you can exit the imager, remove the microSD card, and get ready for the rest of the process. You do not need to eject the card safely or anything of the sort. Just pop it out, and head back to the [setup instructions](./Home.md).
+Now, you can exit the imager, remove the microSD card, and get ready for the rest of the process.
