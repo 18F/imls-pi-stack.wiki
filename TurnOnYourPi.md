@@ -17,7 +17,7 @@ The same is true for the monitor. Just use one you already have. If you are unab
 
 You imaged the card. Now, remove it from the adapter, and plug it into the bottom of the Raspberry Pi. This 1 minute video shows you how to do this.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/xQdCoA5T8Tk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![insert microsd card](http://img.youtube.com/vi/xQdCoA5T8Tk/0.jpg)](http://www.youtube.com/watch?v=xQdCoA5T8Tk "insert microsd card")
 
 ## Plug in the monitor, keyboard, mouse
 
