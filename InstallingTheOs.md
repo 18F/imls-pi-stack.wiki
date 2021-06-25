@@ -40,6 +40,6 @@ If the concept of an "operating system" is relatively new to you (or you just ne
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/fkGCLIQx1MI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-## Step 4: Exit the imager
+## Step 4: Exit the imager, turn it on
 
-Now, you can exit the imager, remove the microSD card, and get ready for the rest of the process.
+Now, you can exit the imager, remove the microSD card, and [turn on your Raspberry Pi](./TurnOnYourPi).
