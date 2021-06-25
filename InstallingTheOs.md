@@ -6,7 +6,7 @@ To do this, you will need to use a computer that you have administrative access 
 
 There are online videos that explain this as well. [Here's a 3 minute video](https://www.youtube.com/watch?v=l9WSup73KuI) that takes you through the process. You can search for "raspberry pi imager setup" or similar to find other/similar instructions and videos.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/l9WSup73KuI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![install the RPI in 3 minutes](http://img.youtube.com/vi/l9WSup73KuI/0.jpg)](http://www.youtube.com/watch?v=l9WSup73KuI "install the RPI in 3 minutes video")
 
 ## Step 1: Download the Raspberry Pi Imager
 
