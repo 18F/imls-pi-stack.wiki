@@ -13,4 +13,6 @@ Your kit came with instructions. We have also found a few YouTube videos that we
 * [CanaKit Raspberry Pi4 with 8GB RAM Uboxing and Setup (including fan)
 ](https://www.youtube.com/watch?v=n-4IxW9cgN4)
 
+## Installing the operating system
+
 Once you are done, you can next move on to [installing the operating system](./InstallingTheOs).
