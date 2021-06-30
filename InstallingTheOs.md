@@ -20,15 +20,19 @@ Find the microSD card and the adapter that came in the kit. Put the card in the 
 
 You may use your own adapter if you have one you are particularly fond of. The ones in the kits are rather small and fiddly.
 
-If you have never used one of these tiny adapters, this video shows you how to insert the microSD card. When working with these, always be gentle; don't force anything. The cards are directional -- they will only go into the adapter or Raspberry Pi *one way*. Therefore, if you can't get the card in, and it goes [kattywumpus](http://www.todayifoundout.com/index.php/2014/04/origins-kitty-corner-catawampus-cat-words/), then stop, back it out, and try it another way.
+If you have never used one of these tiny adapters, this video shows you how to insert the microSD card. When working with these, always be gentle; don't force anything. The cards are directional&mdash;they will only go into the adapter or Raspberry Pi *one way*. Therefore, if you can't get the card in and it goes [kattywumpus](http://www.todayifoundout.com/index.php/2014/04/origins-kitty-corner-catawampus-cat-words/),  stop! Back the card out, flip it over, and try it again.
 
 [![usb card reader](http://img.youtube.com/vi/YDIWEOL2GYU/0.jpg)](http://www.youtube.com/watch?v=YDIWEOL2GYU "usb card reader")
 
-## Step 3: Install the operating system
+## Step 3a: Remove USB sticks
+
+If you have any USB sticks plugged in to your computer, go ahead and unplug them. You don't want to make a mistake and accidentally erase one in the next step. 
+
+## Step 3b: Install the operating system
 
 Now, open the RPi Imager. If you are on Windows, you'll... click somewhere. Possibly the "start menu?" (Does Windows still have a start menu?) If you're on a Mac, it will be wherever you installed it... probably your Applications folder. 
 
-Once you have launched the Raspberry Pi Imager, click **Operating System**. Then, click **Choose** in order to select an operating system. You will want to select **Raspberry Pi OS (other)**, which will present you with a second menu. From the second menu, select **Raspberry Pi OS Full (32-bit)**. In other words, you want the full, 32-bit Raspberry Pi OS.
+Once you have launched the Raspberry Pi Imager, click **Operating System**. Then, click **Choose** in order to select an operating system. You will want to select **Raspberry Pi OS (other)**, which will present you with a second menu. From the second menu, select **Raspberry Pi OS Full (32-bit)**. 
 
 Next, click **Storage**. Again, you'll get a list of options. Select your microSD card. It will show up with a name like *16GB Generic Blah Blah* or something. (We're aware that "or something" conceals a great many sins. However, we're uncertain exactly how it will appear on your computer.)
 
@@ -42,4 +46,4 @@ If the concept of an "operating system" is relatively new to you (or you just ne
 
 ## Step 4: Exit the imager, turn it on
 
-Now, you can exit the imager, remove the microSD card, and [turn on your Raspberry Pi](./TurnOnYourPi).
+After the OS is installed, and the verification completes, you can exit the imager, remove the microSD card, and [turn on your Raspberry Pi](./TurnOnYourPi).

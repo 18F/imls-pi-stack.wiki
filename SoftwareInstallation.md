@@ -1,14 +1,23 @@
 # Software Installation
 
-To set up a Raspberry Pi, a librarian first needs to install the [Raspberry OS](https://www.raspberrypi.org/software/) onto a microSD card, and then they need to pull the relevant packages from this repository. 
+The software that drives the wifi monitoring is not only free and open, it is in the *public domain* in the United States.
 
-## Installing the OS
+## Visit this page
 
-<img src="https://github.com/cantsin/imls-pi-stack/blob/main/images/imager.png?raw=true" align="right" width="300px" style="padding: 1em;" alt="the raspberry pi imager; CC0"/>
+You were probably reading this page on a phone, tablet, or laptop. Now, we recommend you open *this page* on the Raspberry Pi itself.
 
-To setup the Raspberry Pi, we first ask the user to download the [Raspberry Pi Imager](https://www.raspberrypi.org/software/). This is a free and open tool for Mac, Windows, and Linux that aids in the creation of microSD cards for the Pi. 
+You probably already have a web browser open from the previous step. In the URL bar, type in the URL for this repository:
 
-The imaging tool allows the user to select their operating system (there are multiple options), and then install it on a microSD card plugged into their computer. It is free, open, reliable, and makes it very easy to set up the "boot disk" for the Raspberry Pi.
+https://github.com/cantsin/imls-pi-stack
+
+Then, click on `Wiki` at the top of the page, and find your way *right back here*.
+## Open a Terminal
+
+Once you're back on this page, open up a terminal. There's a little black window icon in the upper-left of the Raspberry Pi. 
+
+[[/images/pi-command-prompt.png|location of pi command prompt]]
+
+
 
 ## Adding the packages in this repository
 
