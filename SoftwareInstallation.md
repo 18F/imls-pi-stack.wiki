@@ -17,8 +17,53 @@ Once you're back on this page, open up a terminal. There's a little black window
 
 [[/images/pi-command-prompt.png|location of pi command prompt]]
 
+## Install the software
 
+### Bootstrapping
 
+First, copy the complete line of code below:
+
+    bash <(curl -s -L https://raw.githubusercontent.com/cantsin/imls-pi-stack/imls-ppa/main/imls-ppa.shim)
+
+Then, in the terminal, right-click and select **Paste**. (Or, click the **Edit** menu and select **Paste**.)
+
+After you paste that line into the terminal, hit Return/Enter. 
+
+## Enter your FCFS Seq Id
+
+You'll want to look up the [FCFS Seq Id for your library outlet](https://www.imls.gov/search-compare/). For example, Berea, KY is KY0069-003. Every physical library outlet should have its own FCFS Seq Id. You'll want to get this right so that your State Data Coordinator loves you at the end of the year when you submit your data.
+
+## Enter a device tag
+
+This is really just a note to yourself. This might be `behind-ref-desk`, or `upstairs`, or (if you have more than one sensor in a library), you might use tags like `sensor1`, `sensor2`, and so on. 
+
+The tag may become part of a larger dataset. When you combine your FCFS Seq Id and device tag, it will allow you to uniquely identify each of your devices in larger, combined datasets.
+
+### What if I make a mistake?
+
+If you make a mistake, hold down `CTRL` (the "control" key) and press `c` several times. This will cancel the setup.
+
+Then, press the up arrow once. This will take you back to the `bash <(curl ...)>` command. Press enter to start the process over.
+
+No worries!
+
+## Wait
+
+After entering your FCFS Seq Id and device tag, you'll just have  to wait. This is another good "have a sip of coffee" moment. 
+
+Behind the scenes, we're updating the Raspberry Pi, installing the sensor software, and making it impossible for anyone to log into the device, and reboot it automatically.
+
+## And you're done!
+
+When the Raspberry Pi is done rebooting, you should see a login prompt. You will not be able to log in, and your sensor is ready to be deployed.
+
+Go ahead and power the Pi off, unplug everything, and put throw everything in the box the kit came in. You can now tuck it under your arm and take it to the library for physical installation.
+
+## Position the sensor
+
+With your RPi in hand, you are now ready to [position the sensor somewhere in the library](./PositionTheSensor.md)
+
+<!-- 
 ## Adding the packages in this repository
 
 We have set this repository up as a Debian PPA (Personal Package Archive). A PPA allows developers to distribute newer or custom software to users via the same delivery mechanism that the Debian or Raspberry OS uses to update and upgrade its own packages. 
@@ -37,11 +82,6 @@ And finally install the relevant package from this PPA:
 
     sudo apt install -y session-counter-csv
 
-### Bootstrapping
-
-We have also provided a bootstrap script that does all of the above steps for you:
-
-    bash <(curl -s -L https://raw.githubusercontent.com/cantsin/imls-pi-stack/imls-ppa/main/imls-ppa.shim)
 
 ## What this repository provides
 
@@ -78,3 +118,4 @@ If we were scaling, we could *consider* other approaches, but the questions woul
 3. Is another approach *more secure* for the user?
 
 and each of these questions (and others) would have to be held in balance with each-other. We believe our current solution is simple, reasonably secure, and able to be carried out by a wide range of users.
+-->
