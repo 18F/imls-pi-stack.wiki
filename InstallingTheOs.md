@@ -1,6 +1,6 @@
 # Installing Raspberry Pi OS
 
-This process takes roughly 15 minutes. Ideally, you complete this process before you begin setting up your Raspberry Pi.
+This process takes roughly 15 minutes. 
 
 To do this, you will need to use a computer that you have administrative access on. 
 
