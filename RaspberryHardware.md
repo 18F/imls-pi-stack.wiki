@@ -26,9 +26,10 @@ The wifi built into the Raspberry Pi is not capable of serving as a sensor due t
 Devices **tested and supported** by the sensor software:
 
 * [PAU06](https://www.amazon.com/Panda-Wireless-PAU06-300Mbps-Adapter/dp/B00JDVRCI0/)
-* [PAU09](https://www.amazon.com/Panda-Wireless-PAU09-Adapter-Antennas/dp/B01LY35HGO/)
+* ~[PAU09](https://www.amazon.com/Panda-Wireless-PAU09-Adapter-Antennas/dp/B01LY35HGO/)~
+  - We do not recommend the PAU09 anymore as this adapter does not seem to work reliably with the RPI. Your mileage may vary, however. 
 
-*List last updated 20210625*
+*List last updated 20210708*
 ## Support for other Wifi devices
 
 We only support the Ralink family of adapters currently. We should be able to support other adapters, as long as they are capable of switching to [WiFi monitoring mode](https://en.wikipedia.org/wiki/Monitor_mode).
