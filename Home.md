@@ -4,7 +4,7 @@ This software helps libraries ethically and anonymously estimate how many people
 
 ## Overview
 
-If you are at a library that would like to build and deploy a wifi estimation sensor, we **highly recommend** you first read the documentation. The docs will help you buy a sensor, set it up, install the code that does the monitoring, and extract your data for your own reporting as well as state/federal `WIFISESS` PLS reporting.
+If you are at a library that would like to build and deploy a wifi estimation sensor, we **highly recommend** you first read the documentation. Reading through the sections on the right is what we recommend. The docs will help you buy a sensor, set it up, install the code that does the monitoring, and extract your data for your own reporting as well as state/federal `WIFISESS` PLS reporting.
 
 We have piloted the technology and documentation with colleagues of yours, and yes, you are able to do this. 
 
