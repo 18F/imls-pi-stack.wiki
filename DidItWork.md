@@ -33,5 +33,4 @@ You can use this data in your budgeting and reporting processes.
 
 ## Processing the data
 
-At some point, you might want to pull the CSV into a spreadsheet and do some number crunching. [We have a short primer on working with the sensor data](./WorkingWithTheData.md).
-
+At some point, you might want to pull the CSV into a spreadsheet and do some number crunching. <!-- [We have a short primer on working with the sensor data](./WorkingWithTheData.md). -->
