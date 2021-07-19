@@ -55,7 +55,7 @@ No worries!
 
 ## Wait
 
-After entering your FCFS Seq Id and device tag, you'll just have to wait. This is another good "have a sip of coffee" moment. 
+After entering your FCFS Seq Id and device tag (and optionally the API word pairs), you'll just have to wait. This is another good "have a sip of coffee" moment. 
 
 Behind the scenes, we're installing the Raspberry Pi software.
 
