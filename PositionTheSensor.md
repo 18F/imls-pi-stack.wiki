@@ -26,4 +26,4 @@ After you plug it in, give the device a few minutes.
 
 ## See if it worked
 
-At this point, we can answer the question [did it work?](./DidItWork.md)
+At this point, we can answer the question [did it work?](./DidItWork)
