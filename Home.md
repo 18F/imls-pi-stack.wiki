@@ -8,9 +8,13 @@ If you are at a library that would like to build and deploy a wifi estimation se
 
 We have piloted the technology and documentation with colleagues of yours, and yes, you are able to do this. 
 
+## Upgrading from v1 to v2
+
+If you already have an older version of our software, we recommend doing a clean re-install of the [Raspberry OS](./InstallingTheOs) and then proceeding to [software installation](./SoftwareInstallation). (And _thank you_ for piloting both versions!)
+
 ## Purchasing
 
-We have  [requirements](./RaspberryHardware) regarding the hardware for the sensor, and recommendations for what you can buy to build your own wifi sensor.
+We have [requirements](./RaspberryHardware) regarding the hardware for the sensor, and recommendations for what you can buy to build your own wifi sensor.
 
 The software that drives the wifi sensors only works with a limited set of hardware.
 
