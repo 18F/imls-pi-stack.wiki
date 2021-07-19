@@ -59,7 +59,7 @@ Go ahead and power the Pi off, unplug everything, and put throw everything in th
 
 ## Position the sensor
 
-With your RPi in hand, you are now ready to [position the sensor somewhere in the library](./PositionTheSensor.md)
+With your RPi in hand, you are now ready to [position the sensor somewhere in the library](./PositionTheSensor)
 
 <!-- 
 ## Adding the packages in this repository
