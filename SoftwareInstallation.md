@@ -43,19 +43,17 @@ The tag may become part of a larger dataset. When you combine your FCFS Seq Id a
 
 If you make a mistake, hold down `CTRL` (the "control" key) and press `c` several times. This will cancel the setup.
 
-Then, press the up arrow once. This will take you back to the `bash <(curl ...)>` command. Press enter to start the process over.
+Then, press the up arrow once. This will take you back to the `bash <(curl ...)` command. Press enter to start the process over.
 
 No worries!
 
 ## Wait
 
-After entering your FCFS Seq Id and device tag, you'll just have  to wait. This is another good "have a sip of coffee" moment. 
+After entering your FCFS Seq Id and device tag, you'll just have to wait. This is another good "have a sip of coffee" moment. 
 
-Behind the scenes, we're updating the Raspberry Pi, installing the sensor software, and making it impossible for anyone to log into the device, and reboot it automatically.
+Behind the scenes, we're installing the Raspberry Pi software.
 
 ## And you're done!
-
-When the Raspberry Pi is done rebooting, you should see a login prompt. You will not be able to log in, and your sensor is ready to be deployed.
 
 Go ahead and power the Pi off, unplug everything, and put throw everything in the box the kit came in. You can now tuck it under your arm and take it to the library for physical installation.
 
