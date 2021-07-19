@@ -39,6 +39,12 @@ This is really just a note to yourself. This might be `behind-ref-desk`, or `ups
 
 The tag may become part of a larger dataset. When you combine your FCFS Seq Id and device tag, it will allow you to uniquely identify each of your devices in larger, combined datasets.
 
+## Enter an API key (optional)
+
+If you have a key for [api.data.gov](https://api.data.gov) then you may enter it now. Press "y" or "yes" to continue. If not, type in "n" or "no" to finish configuration. 
+
+If you do have a key, please convert it to word pairs for input. To do this, follow [step 7](https://federalist-126760f7-e6ff-4146-9b00-e8966a80d7f0.app.cloud.gov/site/cantsin/10x-shared-components-phase-3/install/#step-7-enter-your-apidatagov-key) on the v1 documentation site. (Please ignore the other steps, and return here for further v2 documentation). 
+
 ### What if I make a mistake?
 
 If you make a mistake, hold down `CTRL` (the "control" key) and press `c` several times. This will cancel the setup.
