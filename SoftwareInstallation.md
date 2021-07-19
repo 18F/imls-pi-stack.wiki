@@ -8,7 +8,7 @@ You were probably reading this page on a phone, tablet, or laptop. Now, we recom
 
 You probably already have a web browser open from the previous step. In the URL bar, type in the URL for this repository:
 
-https://github.com/cantsin/imls-pi-stack
+https://github.com/18F/imls-pi-stack
 
 Then, click on `Wiki` at the top of the page, and find your way *right back here*.
 ## Open a Terminal
@@ -23,7 +23,7 @@ Once you're back on this page, open up a terminal. There's a little black window
 
 First, copy the complete line of code below:
 
-    bash <(curl -s -L https://raw.githubusercontent.com/cantsin/imls-pi-stack/imls-ppa/main/imls-ppa.shim)
+    bash <(curl -s -L https://raw.githubusercontent.com/18F/imls-pi-stack/imls-ppa/main/imls-ppa.shim)
 
 Then, in the terminal, right-click and select **Paste**. (Or, click the **Edit** menu and select **Paste**.)
 
@@ -43,7 +43,7 @@ The tag may become part of a larger dataset. When you combine your FCFS Seq Id a
 
 If you have a key for [api.data.gov](https://api.data.gov) then you may enter it now. Press "y" or "yes" to continue. If not, type in "n" or "no" to finish configuration. 
 
-If you do have a key, please convert it to word pairs for input. To do this, follow [step 7](https://federalist-126760f7-e6ff-4146-9b00-e8966a80d7f0.app.cloud.gov/site/cantsin/10x-shared-components-phase-3/install/#step-7-enter-your-apidatagov-key) on the v1 documentation site. (Please ignore the other steps, and return here for further v2 documentation). 
+If you do have a key, please convert it to word pairs for input. To do this, follow [step 7](https://federalist-126760f7-e6ff-4146-9b00-e8966a80d7f0.app.cloud.gov/site/18F/10x-shared-components-phase-3/install/#step-7-enter-your-apidatagov-key) on the v1 documentation site. (Please ignore the other steps, and return here for further v2 documentation). 
 
 ### What if I make a mistake?
 
@@ -74,12 +74,12 @@ We have set this repository up as a Debian PPA (Personal Package Archive). A PPA
 
 To add the IMLS PPA as a repository, you will need to add two GPG keys used to sign (verify the authenticity) of the packages in this repository:
 
-    curl -s --compressed https://github.com/cantsin/imls-pi-stack/imls-ppa/KEY.gpg | sudo apt-key add -
-    curl -s --compressed https://github.com/cantsin/imls-pi-stack/imls-ppa/KEY_ALT.gpg | sudo apt-key add -
+    curl -s --compressed https://github.com/18F/imls-pi-stack/imls-ppa/KEY.gpg | sudo apt-key add -
+    curl -s --compressed https://github.com/18F/imls-pi-stack/imls-ppa/KEY_ALT.gpg | sudo apt-key add -
 
 You may then add the PPA and update its package list on your system:
 
-    sudo curl -s --compressed -o /etc/apt/sources.list.d/imls-ppa.list https://github.com/cantsin/imls-pi-stack/imls-ppa/contents.list
+    sudo curl -s --compressed -o /etc/apt/sources.list.d/imls-ppa.list https://github.com/18F/imls-pi-stack/imls-ppa/contents.list
     sudo apt update -y
 
 And finally install the relevant package from this PPA:

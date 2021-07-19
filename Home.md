@@ -34,4 +34,4 @@ After you get your Pi turned on, you can install the [software](./SoftwareInstal
 
 This software was developed by James Tranovich and Matt Jadud, federal software engineers with [18F](https://18f.gsa.gov/), with funding support from [10x](https://10x.gsa.gov/) and in collaboration with the [Institute of Museum and Library Services](https://imls.gov/). 
 
-This software is in the **public domain**. No promises are made regarding its functionality or fitness. See the [LICENSE](https://github.com/cantsin/imls-pi-stack/blob/main/LICENSE.md) for more information.
+This software is in the **public domain**. No promises are made regarding its functionality or fitness. See the [LICENSE](https://github.com/18F/imls-pi-stack/blob/main/LICENSE.md) for more information.

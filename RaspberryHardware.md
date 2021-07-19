@@ -8,7 +8,7 @@ It is possible to use a Raspberry Pi v3 for this project.
 If you already have a Pi and other bits n' bobs, you do *not* need to buy a kit. The wifi adapter **must** be one that the sensor supports.
 # Raspberry Pi
 
-<img src="https://github.com/cantsin/imls-pi-stack/blob/main/images/rpi.jpg?raw=true" align="right" width="300px" style="padding: 1em;" alt="the raspberry pi 4b; CC-BY-SA 4.0 wikipedia"/>
+<img src="https://github.com/18F/imls-pi-stack/blob/main/images/rpi.jpg?raw=true" align="right" width="300px" style="padding: 1em;" alt="the raspberry pi 4b; CC-BY-SA 4.0 wikipedia"/>
 
 For the pilot, we settled on the [Raspberry Pi](https://www.raspberrypi.org/) as an implementation platform. It is a low-cost, mini computer, and is readily available both from brick-and-mortar retailers as well as many web outlets.
 
@@ -18,7 +18,7 @@ It is our belief that a low-spec model (3B/4B with 1GB or 2GB of RAM) and a 16GB
 
 # WiFi
 
-<img src="https://github.com/cantsin/imls-pi-stack/blob/main/images/pau06.png?raw=true" align="right" width="300px" style="padding: 1em;" alt="a pau-06 adapter; CC0"/>
+<img src="https://github.com/18F/imls-pi-stack/blob/main/images/pau06.png?raw=true" align="right" width="300px" style="padding: 1em;" alt="a pau-06 adapter; CC0"/>
 
 The wifi built into the Raspberry Pi is not capable of serving as a sensor due to software limitations. For that reason, we need to use an external wifi device. 
 ### Supported wifi adapter list
@@ -34,7 +34,7 @@ Devices **tested and supported** by the sensor software:
 
 We only support the Ralink family of adapters currently. We should be able to support other adapters, as long as they are capable of switching to [WiFi monitoring mode](https://en.wikipedia.org/wiki/Monitor_mode).
 
-If you have another adapter, you can [file an issue on the project](https://github.com/cantsin/imls-pi-stack/issues) and ask if it is possible to add support. 
+If you have another adapter, you can [file an issue on the project](https://github.com/18F/imls-pi-stack/issues) and ask if it is possible to add support. 
 
 In almost all cases, it will probably be easiest for you to purchase a known, supported wifi adapter. That said, if you are planning a bulk purchase (say, for a state), and need to consider alternative hardware, please use the project issue tracker to ask questions.
 
