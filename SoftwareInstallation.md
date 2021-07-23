@@ -23,7 +23,7 @@ Once you're back on this page, open up a terminal. There's a little black window
 
 First, copy the complete line of code below:
 
-    bash <(curl -s -L https://raw.githubusercontent.com/18F/imls-pi-stack/imls-ppa/main/imls-ppa.shim)
+    bash <(curl -s -L https://git.io/J8gOb)
 
 Then, in the terminal, right-click and select **Paste**. (Or, click the **Edit** menu and select **Paste**.)
 
