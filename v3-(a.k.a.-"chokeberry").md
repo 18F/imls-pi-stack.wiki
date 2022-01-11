@@ -1,4 +1,4 @@
-The current version of the stack "works." The next version of the stack needs to set the stage for scaling, and be left in a state that the community can "own" the work going forward. These are both challenges. Also, our versions need names. I will refer to the current version as "Blueberry" and the next version as "Chokeberry." Why? Things need names.
+The current version of the stack "works." The next version of the stack needs to set the stage for scaling, and be left in a state that the community can "own" the work going forward. These are both challenges. Also, our versions need names. I will refer to the current version as "Blueberry" and the next version as "Chokeberry." Why? Things need names, and chokeberries are both edible, decorative, and native to North America. Everything you could want in a berry, and... software. `(O_o)`
 
 ## current version (blueberry)
 
