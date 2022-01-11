@@ -18,7 +18,7 @@ This is an **awful process**. It is a testament to the community, and the value 
 
 Let's reimagine the setup. 
 
-### sdc creates server, librarian sets up a sensor
+### scenario 1: sdc creates server, librarian sets up a sensor
 
 First, what could it look like for an individual librarian? We'll assume an SDC office has created the server already.
 
@@ -33,9 +33,9 @@ First, what could it look like for an individual librarian? We'll assume an SDC 
 7. Put the card in the RPi, plug it in, and wait.
 8. By visiting the server, they can see when their sensor was last active (accurate to the minute).
 
-The difference here is that they visit a webpage, and the "installation" involves dragging-and-dropping the contents of a zipfile onto a microSD card. 
+In Blueberry, there were many manual interventions. In Chokeberry, an SDC office could load a list of 1, 10, or 100 email addresses, push "send," and then the setup process "just happens" from their point of view. For the librarian, they copy files onto a microSD card, insert it, and then go back to the server in order to check for a "heartbeat" from the sensor. There's no command line, there's no entering API keys... it should "just work." (It won't, so we'll have to find the points of failure, and write debugging docs to support the community... but, there are many *fewer* points of possible failure in this hypothetical than there are in our current process.) 
 
-### sdc creates server, and sets up lots of sensors
+### scenario 2: dc creates server, and sets up lots of sensors
 
 If we want to eliminate the librarian's role, an SDC shop could instead do the following:
 
