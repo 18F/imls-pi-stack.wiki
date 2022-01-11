@@ -25,9 +25,9 @@ First, what could it look like for an individual librarian? We'll assume an SDC 
 1. A librarian buys an RPi kit.
 2. They are sent an invite from their SDC to get the sensor software.
 3. They visit the link they are sent. (We'll call this "the server.")
-4. They are asked for two pieces of information:
-    a. They search for and select their FCFS Seq Id.
-    b. They enter a tag or other personal identifier.
+4. They are asked for two pieces of information:<br>
+&nbsp;&nbsp;a. They search for and select their FCFS Seq Id.<br>
+&nbsp;&nbsp;b. They enter a tag or other personal identifier.<br>
 5. They are given a link to download the sensor software.
 6. The software is a zipfile. They open it, and drag the contents onto a microSD card.
 7. Put the card in the RPi, plug it in, and wait.
@@ -41,9 +41,9 @@ If we want to eliminate the librarian's role, an SDC shop could instead do the f
 
 1. Create a CSV of libraries (FCFS Sequence Ids and tags).
 2. Load that into a small "tool" for creating microSD cards.
-3. Rinse and repeat:
-    a. Insert a microSD card.
-    b. Click "create next card"
+3. Rinse and repeat:<br>
+&nbsp;&nbsp;a. Insert a microSD card.<br>
+&nbsp;&nbsp;b. Click "create next card"<br>
 
 Then, an SDC office could mail out microSD cards. The librarian setup would then look like:
 
