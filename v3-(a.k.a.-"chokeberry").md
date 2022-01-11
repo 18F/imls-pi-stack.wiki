@@ -35,7 +35,7 @@ First, what could it look like for an individual librarian? We'll assume an SDC 
 
 In Blueberry, there were many manual interventions. In Chokeberry, an SDC office could load a list of 1, 10, or 100 email addresses, push "send," and then the setup process "just happens" from their point of view. For the librarian, they copy files onto a microSD card, insert it, and then go back to the server in order to check for a "heartbeat" from the sensor. There's no command line, there's no entering API keys... it should "just work." (It won't, so we'll have to find the points of failure, and write debugging docs to support the community... but, there are many *fewer* points of possible failure in this hypothetical than there are in our current process.) 
 
-### scenario 2: dc creates server, and sets up lots of sensors
+### scenario 2: sdc creates server, and sets up lots of sensors
 
 If we want to eliminate the librarian's role, an SDC shop could instead do the following:
 
