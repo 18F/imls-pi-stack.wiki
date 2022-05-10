@@ -7,3 +7,11 @@
 8. [Positioning Things](./PositionTheSensor)
 9. [Did it Work?](./DidItWork)
 10. [Acknowledgements](./Acks)
+
+-------
+
+**Version Next**
+
+1. [Setting up a sensor](./setting-up-a-sensor)
+2. [Viewing the data](./viewing-data)
+3. [Extracting data](./extracting-data)
