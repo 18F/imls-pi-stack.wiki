@@ -30,6 +30,10 @@ By container-based, I mean that it provisions devices as "brainless" devices tha
 
 In this regard, we would develop a base image, and push our sensing code as a container. Customization (eg. FCFS Id) would be set as a per-device config value in the openBalena dashboard (not in the containers), and we would have centralized log capture/monitoring as well as centralized configuration.
 
+I'm unclear at the moment where [open-balena-admin](https://github.com/dcaputo-harmoni/open-balena-admin) comes into play if you're running openBalena. Does it do things via WWW that would otherwise be command-line operations? 
+
+I'm also unclear how to build a custom openBalena base image; we would likely need to do this in order to have device tree overlay for monitor mode.
+
 We would continue to run Directus for data capture and visualization. In this regard, we have separation of concerns.
 
 ## Compare and contrast
