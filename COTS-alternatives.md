@@ -1,0 +1,42 @@
+We have, in previous phases of the work, imagined sensor management [by hook or by crook](https://grammarist.com/phrase/by-hook-or-by-crook/). This was, in part, because of necessity: we were working under time constraints, and had no infrastructure on which to maintain a long-lived sensor deployment.
+
+As we move into our scaling phase, we have access to infrastructure. Committing to tooling -- whether homegrown or COTS -- is a commitment. 
+
+That said, if we consider this next phase the final stepping stone on the scaling journey, where we go from 20 devices to several hundred, this is still an opportunity to *fail forward*. That is, we can either generate new infrastructure for provisioning and maintaining devices, or we can use existing COTS tooling, and *see how it goes*.
+
+## Assumptions
+
+We are working from a small set of requirements:
+
+1. We MUST use open solutions.
+2. Licensing costs MUST be zero. 
+3. Software SHOULD run on a Linux stack.
+
+## COTS Options
+
+There are a few options. 
+
+### ThingsBoard
+
+[thingsboard.io](https://thingsboard.io/) CE is an open system for provisioning, managing, collecting data from, and visualizing IoT sensor platforms. It would appear that we could set up [automatic provisioning](https://thingsboard.io/docs/user-guide/device-provisioning/) (meaning that we have a base image, and when we install that on a RPi, it will on first boot talk to the TB server and provision API keys and other secrets/information.) 
+
+There is a lot to learn here. This would arguably eliminate [directus.io](https://directus.io) as our data collection backend, as it would become redundant. ThingsBoard is not only a provisioning/management platform, but also a data collection and visualization platform. 
+
+### openBalena
+
+[openBalena](https://www.balena.io/docs/learn/welcome/introduction/) is a container-based framework for provisioning and managing a fleet of IoT devices. It is strictly about provisioning and management (unlike ThingsBoard). 
+
+By container-based, I mean that it provisions devices as "brainless" devices that know how to connect to the control node. Once connected, it is possible to push containerized services to those edge devices, update services, set per-device (or whole-fleet) configuration values, and so on. 
+
+In this regard, we would develop a base image, and push our sensing code as a container. Customization (eg. FCFS Id) would be set as a per-device config value in the openBalena dashboard (not in the containers), and we would have centralized log capture/monitoring as well as centralized configuration.
+
+We would continue to run Directus for data capture and visualization. In this regard, we have separation of concerns.
+
+## Compare and contrast
+
+I have not used ThingsBoard, but I have tried openBalena. with oB, I was able to set up a base image, push  a container to the device, and interact with it. 
+
+:shrug:
+
+The benefit to going COTS here is that we are not reinventing the wheel. Our home-grown solution for device provisioning involves creating a setup process for imaging devices. We can set devices to auto-update, but we cannot configure or interact with a device once deployed. We have no clear logging strategy, making debugging devices at the edge difficult. In short, our solution is a "fire and forget" solution, where as something like openBalena provides C&C (command and control) over the IoT fleet.
+
