@@ -12,6 +12,7 @@
 
 **Version Next**
 
-1. [Setting up a sensor](./setting-up-a-sensor)
+1. [Setting up sensor(s)](./setting-up-a-sensor)
+2. [COTS alternatives for sensing](./cots-alternatives)
 2. [Viewing the data](./viewing-data)
 3. [Extracting data](./extracting-data)
