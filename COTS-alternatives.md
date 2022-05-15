@@ -94,7 +94,7 @@ OS VERSION:            balenaOS 2.98.11
 DASHBOARD URL:         https://somedomain.io/devices/d5285df8ac2f222a678d1f8381591e3f/summary
 CPU USAGE PERCENT:     77
 CPU TEMP C:            44
-CPU ID:                1000000089bbf88b
+CPU ID:                1000000089ccf88b
 MEMORY USAGE MB:       230
 MEMORY TOTAL MB:       7862
 MEMORY USAGE PERCENT:  3
@@ -103,3 +103,26 @@ STORAGE USAGE MB:      75
 STORAGE TOTAL MB:      29007
 STORAGE USAGE PERCENT: 0
 ```
+
+Here's my downside considerations...
+
+1. We're going to hopefully have a way to do a network overlay. This means we'll have to do a custom Yocto build of the balena image. There's instructions on their site, but... it will be a thing.
+2. I don't know if you can set custom parameters for the container launches. Put another way, can I set network or USB passthrough to the Docker containers on the edge devices using balena? If not... :/ 
+3. Base OS update is not... supported/available yet in balena/openbalena.
+4. openBalena is considered beta software. 
+
+The alternative is we either go as-was with our deployments to the RPi (acknowledging that we'll automate the imaging process, and eliminate the post-install config), in which case we're in a fire-and-forget universe. Balena, in theory, lets us poke through to the devices once in production.
+
+Hm.
+
+There seems to be a way to update the OS?
+
+```
+jadudm@prickle:/tmp$ balena device os-update d52
+There are no available Host OS update targets for this device
+```
+
+SSH is broken because my SSL keys are broken on the server, I think. openBalena does *not* play nice with LetsEncrypt at the moment. This is bad, meaning we're in a self-signed universe. (Granted... it's unclear how many people will touch the C&C server... but I don't like it.)
+
+
+ 
