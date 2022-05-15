@@ -5,7 +5,7 @@ As we move into our scaling phase, we have access to infrastructure. Committing 
 That said, if we consider this next phase the final stepping stone on the scaling journey, where we go from 20 devices to several hundred, this is still an opportunity to *fail forward*. That is, we can either generate new infrastructure for provisioning and maintaining devices, or we can use existing COTS tooling, and *see how it goes*.
 
 ## Assumptions
-
+https://fleetdm.com/docs/using-fleet/security-best-practices
 We are working from a small set of requirements:
 
 1. We MUST use open solutions.
@@ -123,6 +123,16 @@ There are no available Host OS update targets for this device
 ```
 
 SSH is broken because my SSL keys are broken on the server, I think. openBalena does *not* play nice with LetsEncrypt at the moment. This is bad, meaning we're in a self-signed universe. (Granted... it's unclear how many people will touch the C&C server... but I don't like it.)
+
+## fleetdm
+
+Fleet is an open set of tools for querying the os state of remote devices securely.
+
+https://fleetdm.com/
+
+If we go with our "vanilla" or "homegrown" approach, should we consider baking Fleet into our mix? We need *something* to monitor the devices, I think?
+
+I was looking for IOT fleet monitoring tools, and found this.
 
 
  
