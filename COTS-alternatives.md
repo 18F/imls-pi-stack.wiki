@@ -44,3 +44,62 @@ I have not used ThingsBoard, but I have tried openBalena. with oB, I was able to
 
 The benefit to going COTS here is that we are not reinventing the wheel. Our home-grown solution for device provisioning involves creating a setup process for imaging devices. We can set devices to auto-update, but we cannot configure or interact with a device once deployed. We have no clear logging strategy, making debugging devices at the edge difficult. In short, our solution is a "fire and forget" solution, where as something like openBalena provides C&C (command and control) over the IoT fleet.
 
+## 20220515 MCJ
+
+I set up an openBalena env. I created a VM on DreamCompute (a whitelabeled OpenShift, I think). Grabbed an IP addr, and pointed a domain name I had going spare at it.
+
+I created a "fleet" (`balena fleet create`, I think). With the open edition, there can only be one organization, with as many fleets as we like. In a perfect world, I think we'd have a separate org (with separate users, potentially) for each state. However, if we stay in the open/CE world, we'll have one user that we share credentials for, and have one fleet per state.
+
+I configured an RPi. I did this by downloading the base image, and running `balena os configure` on the image.
+
+I flashed the configured image to my RPi.
+
+I plugged it in (after finding a switch, and some ethernet cables, and...). It showed up with a `balena device` listing.
+
+```
+jadudm@prickle:~/path$ balena devices -f maine -j 
+[
+    {
+        "id": 1,
+        "uuid": "d5285df8ac2f222a678d1f8381591e3f",
+        "device_name": "black-sea",
+        "device_type": "raspberrypi4-64",
+        "fleet": "admin/maine",
+        "status": "Idle",
+        "is_online": true,
+        "supervisor_version": "12.11.38",
+        "os_version": "balenaOS 2.98.11",
+        "dashboard_url": "https://somedomain.io/devices/d5285df8ac2f222a678d1f8381591e3f/summary"
+    }
+]
+jadudm@prickle:~/path$ balena devices
+ID UUID    DEVICE NAME DEVICE TYPE     FLEET       STATUS IS ONLINE SUPERVISOR VERSION OS VERSION       DASHBOARD URL
+1  d5285df black-sea   raspberrypi4-64 admin/maine Idle   true      12.11.38           balenaOS 2.98.11 https://somedomain.io/devices/d5285df8ac2f222a678d1f8381591e3f/summary
+
+jadudm@prickle:~/path$ balena device d52
+== BLACK SEA
+ID:                    1
+DEVICE TYPE:           raspberrypi4-64
+STATUS:                idle
+IS ONLINE:             true
+IP ADDRESS:            192.168.1.165
+MAC ADDRESS:           AB:A6:32:D3:81:21 6B:98:CD:F2:ED:4C
+FLEET:                 admin/maine
+LAST SEEN:             2022-05-15T18:43:03.632Z
+UUID:                  d5285df8ac2f222a678d1f8381591e3f
+COMMIT:                N/a
+SUPERVISOR VERSION:    12.11.38
+IS WEB ACCESSIBLE:     false
+OS VERSION:            balenaOS 2.98.11
+DASHBOARD URL:         https://somedomain.io/devices/d5285df8ac2f222a678d1f8381591e3f/summary
+CPU USAGE PERCENT:     77
+CPU TEMP C:            44
+CPU ID:                1000000089bbf88b
+MEMORY USAGE MB:       230
+MEMORY TOTAL MB:       7862
+MEMORY USAGE PERCENT:  3
+STORAGE BLOCK DEVICE:  /dev/mmcblk0p6
+STORAGE USAGE MB:      75
+STORAGE TOTAL MB:      29007
+STORAGE USAGE PERCENT: 0
+```
